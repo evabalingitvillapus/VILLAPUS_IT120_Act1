@@ -1,0 +1,117 @@
+--Create Folder, Files, and Branches
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~ (master)
+$ mkdir VILLAPUS_IT120_Act1
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~ (master)
+$ cd VILLAPUS_IT120_Act1
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ touch Profile.txt
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ touch Education.txt
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ touch Background.txt
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ touch Readme.txt
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ touch Test.py
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git init
+Initialized empty Git repository in C:/Users/Administrator/VILLAPUS_IT120_Act1/.git/
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git add .
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   Background.txt
+        new file:   Education.txt
+        new file:   Profile.txt
+        new file:   Readme.txt
+        new file:   Test.py
+
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git commit -m "Initial commit - Added all base files"
+[master (root-commit) 652ea67] Initial commit - Added all base files
+ 5 files changed, 14 insertions(+)
+ create mode 100644 Background.txt
+ create mode 100644 Education.txt
+ create mode 100644 Profile.txt
+ create mode 100644 Readme.txt
+ create mode 100644 Test.py
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git add .
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git commit -m "Add initial info to files"
+On branch master
+nothing to commit, working tree clean
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git branch VILLAPUS_B1
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git branch VILLAPUS_B2
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git branch VILLAPUS_B3
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git branch VILLAPUS_B4
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git status
+On branch master
+nothing to commit, working tree clean
+
+
+--CHECKOUT BRANCH 1
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (master)
+$ git checkout VILLAPUS_B1
+Switched to branch 'VILLAPUS_B1'
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B1)
+$ git merge master
+Already up to date.
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B1)
+$ git add Profile.txt
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B1)
+$ git commit -m "Added additional details in Profile.txt"
+[VILLAPUS_B1 1f9c05a] Added additional details in Profile.txt
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B1)
+$ git status
+On branch VILLAPUS_B1
+nothing to commit, working tree clean
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B1)
+$ git branch
+* VILLAPUS_B1
+  VILLAPUS_B2
+  VILLAPUS_B3
+  VILLAPUS_B4
+  master
+
