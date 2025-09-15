@@ -5,3 +5,9 @@ Gender: Female
 Age: 20
 Birthday: May 09, 2005
 Contacts: 0997455990
+Birth Place: Doña Telesfora, Tubay, Agusan del Norte
+Religion: I.F.I
+Father's Name: Cerasin C. Villapus
+Occupation: N/A
+Mother's Name: Ricareen B. Villapus
+Occupation: HouseWife
