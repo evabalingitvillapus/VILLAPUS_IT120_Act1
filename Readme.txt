@@ -209,3 +209,36 @@ Changes to be committed:
   (use "git restore --staged <file>..." to unstage)
         modified:   Readme.txt
 
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B3)
+$ git add Readme.txt
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B3)
+$ git commit -m "Insert commands to Readme.txt"
+[VILLAPUS_B3 25b3ba2] Insert commands to Readme.txt
+ 1 file changed, 211 insertions(+)
+
+
+--CHECKOUT BRANCH 4
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B3)
+$ git checkout VILLAPUS_B4
+Switched to branch 'VILLAPUS_B4'
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B4)
+$ git checkout VILLAPUS_B3 -- Readme.txt
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B4)
+$ git rm Test.py
+rm 'Test.py'
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B4)
+$ git commit -m "Removed Test.py"
+[VILLAPUS_B4 da8d073] Removed Test.py
+ 2 files changed, 211 insertions(+), 2 deletions(-)
+ delete mode 100644 Test.py
+
+Administrator@DESKTOP-MSJPL5R MINGW64 ~/VILLAPUS_IT120_Act1 (VILLAPUS_B4)
+$ git status
+On branch VILLAPUS_B4
+nothing to commit, working tree clean
+
